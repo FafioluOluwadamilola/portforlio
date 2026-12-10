@@ -1,5 +1,6 @@
-import { motion ,useTransform } from "motion/react"
+import { motion ,useTransform, useMotionValueEvent } from "motion/react"
 import { projectData } from "../Data/Projects"
+import { useState } from "react";
 
 const ProjectCard = ({ project, index, scrollYProgress }) => {
 
@@ -27,14 +28,31 @@ const ProjectCard = ({ project, index, scrollYProgress }) => {
     [0, moveY]
   )
 
+const projectAhead = projectData.length -1 - index;
+
+const finalScale = 1 - (projectAhead * 0.15);
+
+const cardScale = useTransform(
+    scrollYProgress,
+    [cardEnd, 1],
+    [1, finalScale]
+)
+
+const scaleInput  = Array.from(
+  {length: projectData.length}, 
+  (_, i) => (i + 1) * projectData.length
+)
+
   return (
     <motion.div
-      className="absolute project-card w-200 h-125 "
+      className="absolute project-card w-200 h-125"
       style={{ 
         left: `${cardX}px`, 
         top: `${cardY}px`,
         x: cardXPosition,
-        y: cardYPosition
+        y: cardYPosition,
+        scale: cardScale,
+        zIndex: index,
       }}>
 
       <div className="relative h-full w-full text-white">
@@ -91,6 +109,16 @@ const ProjectCard = ({ project, index, scrollYProgress }) => {
 
 const ProjectCards = ({ scrollYProgress }) => {
 
+  const [activeIndex, setActiveIndex] = useState(0)
+
+  useMotionValueEvent(scrollYProgress, "change", (latest) => {
+    const newActiveIndex = Math.min(
+      Math.floor(latest * projectData.length),
+      projectData.length - 1
+    )
+    setActiveIndex(newActiveIndex)
+  })
+
 
   return (
     <div>
@@ -104,6 +132,7 @@ const ProjectCards = ({ scrollYProgress }) => {
                 project={project}
                 index={index}
                 scrollYProgress={scrollYProgress}
+                activeIndex={activeIndex}
               />
             )
 
