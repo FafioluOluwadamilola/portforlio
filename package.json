@@ -10,12 +10,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@humanwhocodes/social-logos": "^1.0.0",
     "@tailwindcss/vite": "^4.3.2",
+    "@thesvg/react": "^4.1.7",
     "lucide-react": "^1.23.0",
     "motion": "^12.42.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "tailwindcss": "^4.3.2"
+    "tailwindcss": "^4.3.2",
+    "thesvg": "^4.1.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
