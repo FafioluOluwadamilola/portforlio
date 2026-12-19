@@ -1,14 +1,14 @@
-import { motion ,useTransform, useMotionValueEvent } from "motion/react"
+import { motion, useTransform, useMotionValueEvent } from "motion/react"
 import { projectData } from "../Data/Projects"
 import { useState } from "react";
 
 const ProjectCard = ({ project, index, scrollYProgress }) => {
 
-  const cardStart =  index / projectData.length;  // Calculate the start position of the card based on its index
+  const cardStart = index / projectData.length;  // Calculate the start position of the card based on its index
   const cardEnd = (index + 1) / projectData.length;  // Calculate the end position of the card based on its index
 
-  const cardX = index * 200;  // Each card is 200px wide, so we multiply the index by 200 to get the left position
-  const cardY = index * 100;  // Each card is 100px tall, so we multiply the index by 100 to get the top position
+  const cardX = index * 90;  // Each card is 200px wide, so we multiply the index by 200 to get the left position
+  const cardY = index * -55;  // Each card is 100px tall, so we multiply the index by 100 to get the top position
 
   const centerX = 176;
   const centerY = 200;
@@ -28,31 +28,16 @@ const ProjectCard = ({ project, index, scrollYProgress }) => {
     [0, moveY]
   )
 
-const projectAhead = projectData.length -1 - index;
-
-const finalScale = 1 - (projectAhead * 0.15);
-
-const cardScale = useTransform(
-    scrollYProgress,
-    [cardEnd, 1],
-    [1, finalScale]
-)
-
-const scaleInput  = Array.from(
-  {length: projectData.length}, 
-  (_, i) => (i + 1) * projectData.length
-)
 
   return (
     <motion.div
       className="absolute project-card w-200 h-125"
-      style={{ 
-        left: `${cardX}px`, 
+      style={{
+        left: `${cardX}px`,
         top: `${cardY}px`,
         x: cardXPosition,
         y: cardYPosition,
-        scale: cardScale,
-        zIndex: index,
+        zIndex: index
       }}>
 
       <div className="relative h-full w-full text-white">
