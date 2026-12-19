@@ -14,7 +14,7 @@ const BackgroundBlob = ({color, style, delay}) => {
         ...style,
         position: "absolute",
         backgroundColor: color,
-        filter: "blur(10px)"
+        filter: "blur(80px)"
     };
 
     const blobAnimation = {
