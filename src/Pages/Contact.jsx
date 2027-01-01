@@ -4,7 +4,7 @@ import BackgroundBlob from "../Components/BackgroundBlob"
 
 const Contact = () => {
     return (
-        <div className="h-185.75 relative overflow-hidden flex justify-center w-full py-40 ">
+        <div className="h-185.75 relative overflow-hidden flex justify-center w-full py-40 bg-transparent">
 
             <BackgroundBlob style={{ bottom: "-100px", right: "-150px" }} color="#7C3AED" delay={0} />
             <BackgroundBlob style={{ bottom: "30%", right: "5%" }} color="#7C3AED" delay={12} />
