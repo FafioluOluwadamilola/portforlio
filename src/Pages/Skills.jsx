@@ -1,5 +1,6 @@
 import { Code, Globe } from "lucide-react";
 import { motion } from "framer-motion";
+import { GitHubLogo, GitLogo } from "@humanwhocodes/social-logos";
 
 const Skills = () => {
 
@@ -58,11 +59,11 @@ const Skills = () => {
         },
         {
             name: "Git",
-            icon: Code
+            icon: GitLogo
         },
         {
             name: "GitHub",
-            icon: Code
+            icon: GitHubLogo
         },
         {
             name: "Vite",
@@ -87,7 +88,7 @@ const Skills = () => {
         {
             name: "Appwrite",
             icon: Code
-        }
+        },
     ];
 
 
