@@ -13,14 +13,14 @@ const About = () => {
                 <div className="grid grid-rows-2 gap-3">
                     <div>
                         <img
-                            src="https://images.pexels.com/photos/36713414/pexels-photo-36713414.jpeg"
+                            src="/images/daniil-komov-K6Y3xEjRuh0-unsplash.jpg"
                             className="w-full h-74 object-cover rounded-2xl"
                         />
                     </div>
 
                     <div className="grid grid-cols-2 gap-2">
                         <img
-                            src="https://images.pexels.com/photos/36713413/pexels-photo-36713413.jpeg"
+                            src="/images/1798806082117.jpg"
                             className="w-full h-74 object-cover rounded-2xl"
                         />
 

@@ -77,46 +77,51 @@ const Contact = () => {
 
 
                 {/* Contact Form */}
-                <div className="flex justify-between flex-col gap-2">
+                <div className="flex justify-between flex-col gap-6 w-123.5 h-96.5">
 
-                    <div className="flex gap-2">
+                    <div className="flex w-123.5 h-17 gap-3">
 
-                        <div className="flex flex-col gap-2 w-full">
-                            <label>Name</label>
+                        <div className="flex flex-col w-full">
+                            <label className="text-xs block tracking-wide text-[#6d5fa8] mb-1.5">Name</label>
                             <input 
                                 type="text" 
                                 placeholder="John Doe" 
-                                className="bg-[#E8E4FB]/40 border border-[#7C3AED]/15 rounded-2xl h-11.5 px-3 py-4 w-full" />
+                                className="bg-[#ECECF0]/40 border border-[#0000001A] rounded-xl h-11.5 px-3 py-4 w-59.75 text-sm focus:outline-none focus:border-[#7C3AED] transition-colors placeholder:text-[#717182]/50" />
                         </div>
 
-                        <div className="flex flex-col gap-2 w-full">
-                            <label>Email</label>
+                        <div className="flex flex-col w-full">
+                            <label className="text-xs block tracking-wide text-[#6d5fa8] mb-1.5">Email</label>
                             <input 
                                 type="email" 
-                                placeholder="john.doe@example.com" 
-                                className="bg-[#E8E4FB]/40 border border-[#7C3AED]/15 rounded-2xl h-11.5 px-3 py-4 w-full" />
+                                placeholder="johndoe@example.com" 
+                                className="bg-[#ECECF0]/40 border border-[#0000001A] rounded-xl h-11.5 px-3 py-4 w-59.75 text-sm focus:outline-none focus:border-[#7C3AED] transition-colors placeholder:text-[#717182]/50" />
                         </div>
 
                     </div>
 
-                    <div>
-                        <label>Subject</label>
-                        <input 
-                            type="text" 
-                            placeholder="Subject" 
-                            className="bg-[#E8E4FB]/40 border border-[#7C3AED]/15 rounded-2xl h-11.5 px-3 py-4 w-full" />
 
-                        <label>Message</label>
-                        <textarea 
-                            placeholder="Your Message" 
-                            className="bg-[#E8E4FB]/40 border border-[#7C3AED]/15 rounded-2xl p-2 w-full h-32"
-                        ></textarea>
+                        <div className="w-123.5 h-32 flex flex-col">
+                        <label className=" text-xs block tracking-wide text-[#6d5fa8] mb-1.5">Subject</label>
+                            <input 
+                                type="text" 
+                                placeholder="Subject" 
+                                className="bg-[#ECECF0]/40 border border-[#0000001A] rounded-xl h-11.5 px-3 py-4 w-full text-sm focus:outline-none focus:border-[#7C3AED] transition-colors placeholder:text-[#717182]/50" />
+    
+                        </div>
 
-                    </div>
+                        <div className="w-123.5 h-38.5 flex flex-col">
+                        <label className="text-xs block tracking-wide text-[#6d5fa8] mb-1.5">Message</label>
+                            <textarea 
+                                role="5"
+                                placeholder="Your Message" 
+                                className="bg-[#ECECF0]/40 border border-[#0000001A] rounded-xl px-4 py-3 w-full h-32 text-sm focus:outline-none focus:border-[#7C3AED] transition-colors placeholder:text-[#717182]/50 resize-none"
+                            ></textarea>
+                        </div>
+
 
 
                     <button
-                        className="w-40 flex gap-3 justify-center  bg-[#7c3aed] text-white rounded-full py-3 px-1 hover:opacity-90 transition-opacity"
+                        className=" flex items-center gap-2 heading-font justify-center  bg-[#7c3aed] text-white rounded-full py-3 px-8 hover:opacity-90 transition-opacity shadow-lg shadow-[#030213]/30"
                     >
                         Send message <ArrowUpRightIcon />
                     </button>
